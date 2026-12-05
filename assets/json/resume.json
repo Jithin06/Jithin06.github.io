@@ -5,7 +5,7 @@
     "label": "MS CS Student at USC | Software & Robotics Engineer",
     "image": "",
     "email": "jithinr2105@gmail.com",
-    "url": "https://jithin06.github.io/",
+    "github": "https://github.com/Jithin06",
     "summary": "Software engineer working across robotics, computer vision and backend systems. Currently building real-time robot control and perception software at USC's Baum Family Maker Space."
   },
   "education": [
@@ -120,26 +120,30 @@
       ]
     }
   ],
-  "publications": [
-    {
-      "name": "Self-Governing Assessment Network (SGAN) Based Super-Resolution for CT chest images",
-      "publisher": "IEEE Xplore",
-      "releaseDate": "2023-09-29",
-      "url": "https://ieeexplore.ieee.org/document/10262573",
-      "summary": "The paper leverages deep learning architecture based super-resolution to enhance low-grade chest CT images to improve chances at early detection of chest cancer."
-    }
-  ],
-  "conferences": [
-    {
-      "title": "Presenter",
-      "date": "2023-06-08",
-      "awarder": "IEEE International Conference on Computer, Electronics & Electrical Engineering & their Applications (IC2E3)",
-      "url": "https://drive.google.com/file/d/1R8E0nPYddrqKFRvydw64r8-b7n6xwpQO/view?usp=sharing"
-    }
-  ],
   "projects": [
     {
+      "name": "Forge",
+      "url": "/projects/8_project/",
+      "summary": "Next.js, TypeScript, Supabase, Google Gemini",
+      "highlights": [
+        "2nd place at the AI@USC Hackathon (Nov 2026): a web app that turns a student's idea into concrete build plans at USC's maker spaces, covering access, required trainings, cost and free leftover material.",
+        "Designed an LLM pipeline where Gemini proposes routes and code verifies them: eligibility, prerequisites and pricing are computed from stored data, and routes naming unavailable equipment are rejected.",
+        "Built on Supabase with row-level security on every table and a transactional claim flow, verified by a concurrency test in which exactly 1 of 5 simultaneous claims succeeds."
+      ]
+    },
+    {
+      "name": "StrumOnCue",
+      "url": "/projects/9_project/",
+      "summary": "Python, MuJoCo, Reinforcement Learning, Shadow Hand",
+      "highlights": [
+        "Two simulated Shadow Hands play the ukulele in MuJoCo (USC CSCI 645, with Ekta Jichkar); 28 chords hold in a human-like grip and 5 songs play with both hands.",
+        "Trained fretting and strumming policies with RL on USC's CARC cluster; residual strumming plays held-out patterns and tempos at note F1 0.995–0.999.",
+        "Two hands trained separately play songs together at F1 0.90–0.99."
+      ]
+    },
+    {
       "name": "Image-to-STL Converter",
+      "url": "https://github.com/Jithin06/image-to-stl",
       "summary": "Python, FastAPI, React, PyTorch, Hugging Face Transformers",
       "highlights": [
         "Built a full-stack local AI pipeline (FastAPI backend, React frontend) that converts 2D photos into watertight, 3D-printable STL meshes with zero external API cost.",
@@ -149,6 +153,7 @@
     },
     {
       "name": "Academia",
+      "url": "https://academia-frontend-kappa.vercel.app",
       "summary": "Node.js, React, MongoDB, REST APIs, AWS Lambda, API Gateway, Textract",
       "highlights": [
         "Contributed to a full-stack platform (Node.js/Express REST API, React/Vite frontend) helping students discover professors by research interest, integrating Typesense for fuzzy, synonym-based search that cut query latency by 10x.",
@@ -175,11 +180,47 @@
       ]
     }
   ],
+  "awards": [
+    {
+      "title": "2nd Place, AI@USC Hackathon",
+      "date": "2026-11",
+      "awarder": "AI@USC, University of Southern California",
+      "url": "/projects/8_project/",
+      "summary": "Forge: an AI build planner for USC's maker spaces"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Self-Governing Assessment Network (SGAN) Based Super-Resolution for CT chest images",
+      "publisher": "IEEE Xplore",
+      "releaseDate": "2023-09-29",
+      "url": "https://ieeexplore.ieee.org/document/10262573",
+      "summary": "The paper leverages deep learning architecture based super-resolution to enhance low-grade chest CT images to improve chances at early detection of chest cancer."
+    }
+  ],
+  "conferences": [
+    {
+      "title": "Presenter",
+      "date": "2023-06-08",
+      "awarder": "IEEE International Conference on Computer, Electronics & Electrical Engineering & their Applications (IC2E3)",
+      "url": "https://drive.google.com/file/d/1R8E0nPYddrqKFRvydw64r8-b7n6xwpQO/view?usp=sharing"
+    }
+  ],
   "skills": [
     {
       "name": "Languages",
       "icon": "fa-solid fa-code",
-      "keywords": ["Java", "Python", "C++", "C", "JavaScript", "SQL", "MATLAB", "HTML", "Bash"]
+      "keywords": [
+        "Java",
+        "Python",
+        "C++",
+        "C",
+        "JavaScript",
+        "SQL",
+        "MATLAB",
+        "HTML",
+        "Bash"
+      ]
     },
     {
       "name": "Robotics",
@@ -210,12 +251,29 @@
     {
       "name": "Web & Backend",
       "icon": "fa-solid fa-server",
-      "keywords": ["React", "Node.js", "Express.js", "FastAPI", "Flask", "REST APIs", "MongoDB", "MySQL", "DynamoDB"]
+      "keywords": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "Flask",
+        "REST APIs",
+        "MongoDB",
+        "MySQL",
+        "DynamoDB"
+      ]
     },
     {
       "name": "Tools & Platforms",
       "icon": "fa-solid fa-screwdriver-wrench",
-      "keywords": ["Git", "Docker", "Kubernetes", "AWS (Lambda, API Gateway, SQS, Textract)", "CI/CD", "Tableau"]
+      "keywords": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "AWS (Lambda, API Gateway, SQS, Textract)",
+        "CI/CD",
+        "Tableau"
+      ]
     }
   ],
   "certificates": [
@@ -232,43 +290,6 @@
       "issuer": "Stanford University | DeepLearning.AI",
       "url": "https://drive.google.com/file/d/1AMSUDbh__XG53ikYKE8paRfQri5dhj7i/view?usp=sharing",
       "icon": "fa-solid fa-tag"
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Spark-A-Change Foundation",
-      "position": "Educator",
-      "location": "Mumbai, India",
-      "startDate": "2024-06-01",
-      "endDate": "2024-08-01",
-      "summary": "Education",
-      "highlights": [
-        "Provided academic tutoring in English and Math for 100+ underprivileged children across Grades 1–9 through biweekly instruction.",
-        "Organized post-class distribution of healthy meals and coordinated weekend activities."
-      ]
-    },
-    {
-      "organization": "180 Degrees Consulting (NIT Trichy Chapter)",
-      "position": "Consultant",
-      "location": "Tiruchirappalli, India",
-      "startDate": "2022-10-01",
-      "endDate": "2023-03-01",
-      "summary": "The world's largest consultancy for non-profit organisations and social enterprises",
-      "highlights": [
-        "Restructured and executed the client acquisition process and expanded the mentor network.",
-        "Undertook a Go-To-Market consulting project, conducted two case competitions and organised ConsultXpo, the chapter's flagship annual event."
-      ]
-    },
-    {
-      "organization": "Festember, NIT Trichy",
-      "position": "Treasury Executive & Senior Marketing Manager",
-      "location": "Tiruchirappalli, India",
-      "startDate": "2022-04-01",
-      "endDate": "2023-09-01",
-      "summary": "Arts and Culture",
-      "highlights": [
-        "Led branding and marketing for one of India's largest student-run cultural festivals, raising ₹3.6M in sponsorship from multinational partners."
-      ]
     }
   ],
   "interests": [

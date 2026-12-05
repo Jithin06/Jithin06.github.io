@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{% comment %}
+  Project page: title, one-line summary, tech, links, then media, then the write-up.
+  Media, first one found wins:
+    youtube: <video id>        embeds a YouTube video
+    video:   path/to/file.mp4  plays a local video (poster = img)
+    img:     path/to/image     shows the thumbnail
+{% endcomment %}
+<div class="post project-page">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+    {% if page.tech %}
+      <p class="project-tech">{{ page.tech }}</p>
+    {% endif %}
+    {% include project_links.liquid item=page %}
+  </header>
+
+  <div class="project-media">
+    {% if page.youtube %}
+      <div class="embed-responsive embed-responsive-16by9 rounded z-depth-1">
+        <iframe
+          class="embed-responsive-item"
+          src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}"
+          title="{{ page.title }} demo video"
+          loading="lazy"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    {% elsif page.video %}
+      <video
+        class="img-fluid rounded z-depth-1"
+        src="{{ page.video | relative_url }}"
+        {% if page.img %}
+          poster="{{ page.img | relative_url }}"
+        {% endif %}
+        controls
+        playsinline
+        preload="metadata"
+      ></video>
+    {% elsif page.img %}
+      {% include figure.liquid path=page.img class="img-fluid rounded z-depth-1" alt=page.title %}
+    {% endif %}
+    {% if page.media_caption %}
+      <div class="caption">{{ page.media_caption }}</div>
+    {% endif %}
+  </div>
+
+  <article>
+    {{ content }}
+  </article>
+</div>

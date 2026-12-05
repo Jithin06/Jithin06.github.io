@@ -1,0 +1,22 @@
+{% comment %}
+  Code / demo / project-page links for a project.
+  Usage: {% include project_links.liquid item=project %}
+  Front matter it reads: github, github_repos (list of {label, url}), demo, website.
+{% endcomment %}
+{% assign item = include.item %}
+{% if item.github or item.github_repos or item.demo or item.website %}
+  <div class="project-links {{ include.class }}">
+    {% for repo in item.github_repos %}
+      <a href="{{ repo.url }}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> {{ repo.label }}</a>
+    {% endfor %}
+    {% if item.github %}
+      <a href="{{ item.github }}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+    {% endif %}
+    {% if item.demo %}
+      <a href="{{ item.demo }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+    {% endif %}
+    {% if item.website %}
+      <a href="{{ item.website }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Project page</a>
+    {% endif %}
+  </div>
+{% endif %}

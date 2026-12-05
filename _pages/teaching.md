@@ -2,20 +2,28 @@
 layout: page
 permalink: /volunteering/
 title: volunteering
-description: My best efforts at giving back to the community
+description: Giving back, where I can.
 nav: true
 nav_order: 4
 ---
 
-**Educator — Spark-A-Change Foundation, Mumbai** *(Jun 2024 – Aug 2024)*
-Taught English and Math to 100+ underprivileged children across Grades 1–9 through biweekly instruction, and helped organize post-class meals and weekend activities.
-
-**Treasury Executive & Senior Marketing Manager — Festember, NIT Trichy** *(Apr 2022 – Sep 2023)*
-Led branding and marketing for one of India's largest student-run cultural festivals, raising ₹3.6M in sponsorship from multinational partners.
-
-**Consultant — 180 Degrees Consulting, NIT Trichy chapter** *(Oct 2022 – Mar 2023)*
-Restructured the client acquisition process, ran a Go-To-Market consulting project and two case competitions, and organised ConsultXpo, the chapter's flagship annual event.
-
-**Strategy Volunteer — BloodConnect India**
-
-**National Service Scheme — Tiruchirappalli**
+<ul class="role-list">
+  <li>
+    <div class="role-head"><span><strong>Educator</strong> · Spark-A-Change Foundation, Mumbai</span><span class="role-when">2024</span></div>
+    <p class="role-note">Taught English and Math to 100+ children, Grades 1–9.</p>
+  </li>
+  <li>
+    <div class="role-head"><span><strong>Treasury Exec. &amp; Senior Marketing Manager</strong> · Festember, NIT Trichy</span><span class="role-when">2022–23</span></div>
+    <p class="role-note">Raised ₹3.6M in sponsorship for one of India's largest student-run cultural festivals.</p>
+  </li>
+  <li>
+    <div class="role-head"><span><strong>Consultant</strong> · 180 Degrees Consulting, NIT Trichy</span><span class="role-when">2022–23</span></div>
+    <p class="role-note">Ran a go-to-market project and organized ConsultXpo, the chapter's flagship event.</p>
+  </li>
+  <li>
+    <div class="role-head"><span><strong>Strategy Volunteer</strong> · BloodConnect India</span></div>
+  </li>
+  <li>
+    <div class="role-head"><span><strong>Volunteer</strong> · National Service Scheme, Tiruchirappalli</span></div>
+  </li>
+</ul>
