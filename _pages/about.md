@@ -23,7 +23,7 @@ I build software that sees and acts, at the intersection of **software engineeri
 
 At USC's Baum Family Maker Space I program industrial robot arms (Stäubli TX60, KUKA KR100) and train vision models so they can see what they're working on.
 
-Recently I built [Forge](/projects/8_project/), which took **2nd place at the AI@USC Hackathon**, and [StrumOnCue](/projects/9_project/), in which robot hands learn to play the ukulele.
+Recently I built [Forge](https://jithin06.github.io/projects/8_project/), which took **2nd place at the AI@USC Hackathon**, and [StrumOnCue](https://jithin06.github.io/projects/9_project/), in which robot hands learn to play the ukulele.
 
 Before USC: B.Tech at NIT Trichy, plus research at IIT Bombay, NTU Singapore and IIT Roorkee.
 
