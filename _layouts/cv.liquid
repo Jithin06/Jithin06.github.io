@@ -84,9 +84,12 @@ layout: default
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
             {% case data[0] %}
-              {% when 'awards' %}{% assign section_title = 'Achievements' %}
-              {% when 'work' %}{% assign section_title = 'Experience' %}
-              {% else %}{% assign section_title = data[0] | capitalize %}
+              {% when 'awards' -%}
+                {%- assign section_title = 'Achievements' %}
+              {% when 'work' -%}
+                {%- assign section_title = 'Experience' %}
+              {% else -%}
+                {%- assign section_title = data[0] | capitalize %}
             {% endcase %}
             <h3 class="card-title font-weight-medium">{{ section_title }}</h3>
             <div>

@@ -210,17 +210,7 @@
     {
       "name": "Languages",
       "icon": "fa-solid fa-code",
-      "keywords": [
-        "Java",
-        "Python",
-        "C++",
-        "C",
-        "JavaScript",
-        "SQL",
-        "MATLAB",
-        "HTML",
-        "Bash"
-      ]
+      "keywords": ["Java", "Python", "C++", "C", "JavaScript", "SQL", "MATLAB", "HTML", "Bash"]
     },
     {
       "name": "Robotics",
@@ -237,43 +227,17 @@
     {
       "name": "Computer Vision & ML",
       "icon": "fa-solid fa-eye",
-      "keywords": [
-        "PyTorch",
-        "TensorFlow",
-        "OpenCV",
-        "Vision Transformers",
-        "Hugging Face",
-        "Scikit-learn",
-        "NumPy",
-        "Pandas"
-      ]
+      "keywords": ["PyTorch", "TensorFlow", "OpenCV", "Vision Transformers", "Hugging Face", "Scikit-learn", "NumPy", "Pandas"]
     },
     {
       "name": "Web & Backend",
       "icon": "fa-solid fa-server",
-      "keywords": [
-        "React",
-        "Node.js",
-        "Express.js",
-        "FastAPI",
-        "Flask",
-        "REST APIs",
-        "MongoDB",
-        "MySQL",
-        "DynamoDB"
-      ]
+      "keywords": ["React", "Node.js", "Express.js", "FastAPI", "Flask", "REST APIs", "MongoDB", "MySQL", "DynamoDB"]
     },
     {
       "name": "Tools & Platforms",
       "icon": "fa-solid fa-screwdriver-wrench",
-      "keywords": [
-        "Git",
-        "Docker",
-        "Kubernetes",
-        "AWS (Lambda, API Gateway, SQS, Textract)",
-        "CI/CD",
-        "Tableau"
-      ]
+      "keywords": ["Git", "Docker", "Kubernetes", "AWS (Lambda, API Gateway, SQS, Textract)", "CI/CD", "Tableau"]
     }
   ],
   "certificates": [
